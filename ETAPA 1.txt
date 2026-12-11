@@ -1,0 +1,31 @@
+ETAPA 1:
+
+Correção de registros enviados via arquivos .csv duplicados, fora do formato da coluna, entre outras, para que houvesse o relacionamento de campos corretamente.
+Criação de colunas calculadas.
+Envio do arquivo .pbix com indicadores e gráficos analíticos e estratégicos para a organização, contendo a importação das tabelas e relacionamentos feitos.
+Documento (este) explicativo das análises e visão geral da solicitação feita.
+
+
+Necessidade:
+"Precisamos ter uma visão clara do desempenho dos nossos compradores, permitindo um acompanhamento de indicadores e aprimoramento contínuo das operações, através das metas de condição de pagamento e demandas atendidas, por exemplo.”
+
+
+Análises do banco: 
+
+Tabelas de cadastro:
+FCFO – Tabela de Fornecedores
+GUSUARIO – Tabela de usuários
+TPRD – Tabela de Produtos
+TCPG – Condição de Pagamento
+
+Tabelas de movimento:
+TMOV – Tabela de movimentos de compra
+TITMMOV – Tabela de itens dos movimentos de compra
+
+* Os arquivos .csv não possuíam todos os campos formatados por tipo, alguns foram pontualmente formatados para serem inclusos em consultas.
+
+* O campo CODCOLIGADA é importante ser sempre um separador, visto que ele especifica "empresas" do mesmo grupo e separa os indicadores.
+
+* Na TMOV todos os 122 movimentos possuem CODTMV = 1.2.01, significa que os registros já parecem estar filtrados para um único tipo específico de movimento de compra.
+
+* O primeiro gráfico (a esquerda) já responde uma pergunta estratégica: "Em quais fornecedores nossas compras estão mais concentradas financeiramente?". Já o segundo gráfico (a direita) que mostrar o valor de compras por usuário responsável pelo movimento.
